@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+keras-facenet
+tensorflow
+opencv-python
+numpy
+pillow
+python-multipart
+pickle-mixin
